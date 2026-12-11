@@ -4,3 +4,4 @@
 - **No secrets in the repo.** No keys, passwords, tokens or connection strings. Use Key Vault and managed identity; run secret scanning before every push.
 - **Zero cost.** Stay inside free tiers. No paid AI API. Keep a budget alert on the Azure subscription; keep every Azure resource in one resource group so it can be deleted.
 - **Honest claims.** Only describe work that was actually done and verified.
+- Claude reviews but doesn't write module code.
