@@ -1,6 +1,6 @@
 # LogLens React Dashboard
 
-# Purpose
+## Purpose
 
 React 19 + TypeScript front end for the LogLens API, built as a React refresher course.  Uses mock data (MSW) until the API exists.
 
